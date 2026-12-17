@@ -1,0 +1,69 @@
+[
+  {
+    "id": "555-astable",
+    "title": "555 定时器构成多谐振荡器",
+    "course": "数字电子技术",
+    "chapter": "脉冲波形的产生与整形",
+    "tags": [
+      "555定时器",
+      "多谐振荡器",
+      "占空比"
+    ],
+    "difficulty": "基础",
+    "path": "cards/digital/555-astable.md"
+  },
+  {
+    "id": "74ls161-mod9-counter",
+    "title": "74LS161 反馈清零法构成九进制计数器",
+    "course": "数字电子技术",
+    "chapter": "时序逻辑电路",
+    "tags": [
+      "74LS161",
+      "计数器",
+      "反馈清零",
+      "异步清零"
+    ],
+    "difficulty": "进阶",
+    "path": "cards/digital/74ls161-mod9-counter.md"
+  },
+  {
+    "id": "karnaugh-simplification",
+    "title": "卡诺图化简逻辑函数",
+    "course": "数字电子技术",
+    "chapter": "逻辑函数化简",
+    "tags": [
+      "卡诺图",
+      "最小项",
+      "逻辑化简"
+    ],
+    "difficulty": "基础",
+    "path": "cards/digital/karnaugh-simplification.md"
+  },
+  {
+    "id": "routh-stability",
+    "title": "劳斯判据判断稳定性与参数范围",
+    "course": "自动控制原理",
+    "chapter": "线性系统的时域分析",
+    "tags": [
+      "劳斯判据",
+      "稳定性",
+      "参数范围"
+    ],
+    "difficulty": "基础",
+    "path": "cards/control/routh-stability.md"
+  },
+  {
+    "id": "induction-motor-slip",
+    "title": "异步电动机同步转速与转差率",
+    "course": "电机及拖动",
+    "chapter": "异步电动机原理",
+    "tags": [
+      "异步电动机",
+      "同步转速",
+      "转差率",
+      "转子频率"
+    ],
+    "difficulty": "基础",
+    "path": "cards/motor/induction-motor-slip.md"
+  }
+]

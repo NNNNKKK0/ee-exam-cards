@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>电气自动化期末题型卡</title>
+<!--
+  本地预览：在仓库根目录运行 python3 -m http.server 8000，
+  然后打开 http://localhost:8000/docs/
+  （本页用 fetch 读取 cards.json，直接双击打开 file:// 会被浏览器拦截。）
+-->
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 16px;
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    line-height: 1.6; max-width: 860px; margin-inline: auto;
+  }
+  h1 { font-size: 1.5rem; margin: 8px 0 4px; }
+  .sub { opacity: .75; margin: 0 0 16px; }
+  .controls { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+  .controls select, .controls input {
+    font-size: 1rem; padding: 8px 10px; border-radius: 8px;
+    border: 1px solid #8886; background: transparent; color: inherit;
+  }
+  .controls input { flex: 1; min-width: 160px; }
+  .card {
+    border: 1px solid #8884; border-radius: 12px;
+    padding: 12px 16px; margin-bottom: 12px;
+  }
+  .card h2 { font-size: 1.1rem; margin: 0 0 4px; }
+  .card h2 a { color: inherit; text-decoration: none; }
+  .card h2 a:hover { text-decoration: underline; }
+  .meta { font-size: .9rem; opacity: .8; }
+  .tag {
+    display: inline-block; border: 1px solid #8886; border-radius: 999px;
+    padding: 0 8px; margin-right: 6px; font-size: .85rem;
+  }
+  .empty, .error { opacity: .8; padding: 24px 0; text-align: center; }
+  footer { margin-top: 24px; font-size: .9rem; opacity: .75; }
+</style>
+</head>
+<body>
+<h1>电气自动化期末题型卡</h1>
+<p class="sub">一类题一张卡：识别信号、核心公式、解题步骤、易错点、原创例题。</p>
+
+<div class="controls">
+  <select id="course" aria-label="按课程筛选">
+    <option value="">全部课程</option>
+  </select>
+  <input id="search" type="search" placeholder="搜索题型、章节或标签…" aria-label="关键词搜索">
+</div>
+
+<div id="list"><p class="empty">加载中…</p></div>
+
+<footer>
+  卡片内容 CC BY 4.0，代码 MIT。一人加一张卡就是一个 PR，见仓库 CONTRIBUTING.md。
+</footer>
+
+<script>
+const listEl = document.getElementById('list');
+const courseEl = document.getElementById('course');
+const searchEl = document.getElementById('search');
+let cards = [];
+
+function esc(s) {
+  return String(s).replace(/[&<>"']/g, c => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  }[c]));
+}
+
+function render() {
+  const course = courseEl.value;
+  const kw = searchEl.value.trim().toLowerCase();
+  const shown = cards.filter(c => {
+    if (course && c.course !== course) return false;
+    if (!kw) return true;
+    const hay = [c.title, c.course, c.chapter, c.difficulty, ...(c.tags || [])]
+      .join(' ').toLowerCase();
+    return hay.includes(kw);
+  });
+  if (!shown.length) {
+    listEl.innerHTML = '<p class="empty">没有符合条件的卡片。</p>';
+    return;
+  }
+  listEl.innerHTML = shown.map(c => `
+    <article class="card">
+      <h2><a href="../${esc(c.path)}">${esc(c.title)}</a></h2>
+      <div class="meta">${esc(c.course)} · ${esc(c.chapter)} · 难度：${esc(c.difficulty)}</div>
+      <div>${(c.tags || []).map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>
+    </article>`).join('');
+}
+
+fetch('cards.json')
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(data => {
+    cards = data;
+    [...new Set(cards.map(c => c.course))].forEach(course => {
+      const opt = document.createElement('option');
+      opt.value = course; opt.textContent = course;
+      courseEl.appendChild(opt);
+    });
+    render();
+  })
+  .catch(() => {
+    listEl.innerHTML = '<p class="error">卡片数据加载失败。本地预览请在仓库根目录运行 ' +
+      '<code>python3 -m http.server 8000</code> 后打开 http://localhost:8000/docs/，' +
+      '不要直接双击打开本文件。</p>';
+  });
+
+courseEl.addEventListener('change', render);
+searchEl.addEventListener('input', render);
+</script>
+</body>
+</html>
