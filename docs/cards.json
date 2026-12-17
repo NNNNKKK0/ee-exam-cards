@@ -13,6 +13,46 @@
     "path": "cards/digital/555-astable.md"
   },
   {
+    "id": "555-schmitt-trigger",
+    "title": "555 定时器构成施密特触发器",
+    "course": "数字电子技术",
+    "chapter": "脉冲波形的产生与整形",
+    "tags": [
+      "555",
+      "施密特触发器",
+      "回差电压"
+    ],
+    "difficulty": "基础",
+    "path": "cards/digital/555-schmitt-trigger.md"
+  },
+  {
+    "id": "74ls138-decoder",
+    "title": "74LS138 译码器实现组合逻辑函数",
+    "course": "数字电子技术",
+    "chapter": "组合逻辑电路",
+    "tags": [
+      "74LS138",
+      "译码器",
+      "最小项",
+      "与非门"
+    ],
+    "difficulty": "进阶",
+    "path": "cards/digital/74ls138-decoder.md"
+  },
+  {
+    "id": "74ls151-data-selector",
+    "title": "74LS151 数据选择器选通与实现函数",
+    "course": "数字电子技术",
+    "chapter": "组合逻辑电路",
+    "tags": [
+      "74LS151",
+      "数据选择器",
+      "多路开关"
+    ],
+    "difficulty": "基础",
+    "path": "cards/digital/74ls151-data-selector.md"
+  },
+  {
     "id": "74ls161-mod9-counter",
     "title": "74LS161 反馈清零法构成九进制计数器",
     "course": "数字电子技术",
@@ -25,6 +65,19 @@
     ],
     "difficulty": "进阶",
     "path": "cards/digital/74ls161-mod9-counter.md"
+  },
+  {
+    "id": "jk-flip-flop-toggle",
+    "title": "JK 触发器特性方程与翻转计数",
+    "course": "数字电子技术",
+    "chapter": "时序逻辑电路",
+    "tags": [
+      "JK触发器",
+      "特性方程",
+      "边沿触发"
+    ],
+    "difficulty": "基础",
+    "path": "cards/digital/jk-flip-flop-toggle.md"
   },
   {
     "id": "karnaugh-simplification",
@@ -40,6 +93,46 @@
     "path": "cards/digital/karnaugh-simplification.md"
   },
   {
+    "id": "twos-complement",
+    "title": "原码反码补码转换与表示范围",
+    "course": "数字电子技术",
+    "chapter": "数制与编码",
+    "tags": [
+      "补码",
+      "原码",
+      "反码",
+      "有符号数"
+    ],
+    "difficulty": "基础",
+    "path": "cards/digital/twos-complement.md"
+  },
+  {
+    "id": "synchronous-counter-mod6",
+    "title": "同步六进制计数器状态转换与自启动",
+    "course": "数字电子技术",
+    "chapter": "时序逻辑电路",
+    "tags": [
+      "同步计数器",
+      "状态转换图",
+      "自启动"
+    ],
+    "difficulty": "进阶",
+    "path": "cards/digital/synchronous-counter-mod6.md"
+  },
+  {
+    "id": "second-order-step-response",
+    "title": "二阶系统阶跃响应超调量与峰值时间",
+    "course": "自动控制原理",
+    "chapter": "时域分析法",
+    "tags": [
+      "二阶系统",
+      "超调量",
+      "阻尼比"
+    ],
+    "difficulty": "基础",
+    "path": "cards/control/second-order-step-response.md"
+  },
+  {
     "id": "routh-stability",
     "title": "劳斯判据判断稳定性与参数范围",
     "course": "自动控制原理",
@@ -51,6 +144,71 @@
     ],
     "difficulty": "基础",
     "path": "cards/control/routh-stability.md"
+  },
+  {
+    "id": "feedback-transfer-function",
+    "title": "反馈系统闭环传递函数与直流增益",
+    "course": "自动控制原理",
+    "chapter": "控制系统的数学模型",
+    "tags": [
+      "闭环传递函数",
+      "反馈",
+      "结构图化简"
+    ],
+    "difficulty": "基础",
+    "path": "cards/control/feedback-transfer-function.md"
+  },
+  {
+    "id": "phase-margin",
+    "title": "截止频率与相位裕度计算",
+    "course": "自动控制原理",
+    "chapter": "频域分析法",
+    "tags": [
+      "相位裕度",
+      "截止频率",
+      "伯德图"
+    ],
+    "difficulty": "进阶",
+    "path": "cards/control/phase-margin.md"
+  },
+  {
+    "id": "root-locus-asymptotes",
+    "title": "根轨迹渐近线重心与倾角",
+    "course": "自动控制原理",
+    "chapter": "根轨迹法",
+    "tags": [
+      "根轨迹",
+      "渐近线",
+      "重心"
+    ],
+    "difficulty": "基础",
+    "path": "cards/control/root-locus-asymptotes.md"
+  },
+  {
+    "id": "steady-state-error",
+    "title": "系统型别与稳态误差系数",
+    "course": "自动控制原理",
+    "chapter": "时域分析法",
+    "tags": [
+      "稳态误差",
+      "系统型别",
+      "误差系数"
+    ],
+    "difficulty": "基础",
+    "path": "cards/control/steady-state-error.md"
+  },
+  {
+    "id": "transformer-impedance-referral",
+    "title": "变压器阻抗折算与变比",
+    "course": "电机及拖动",
+    "chapter": "变压器",
+    "tags": [
+      "变压器",
+      "阻抗折算",
+      "变比"
+    ],
+    "difficulty": "基础",
+    "path": "cards/motor/transformer-impedance-referral.md"
   },
   {
     "id": "induction-motor-slip",
@@ -65,5 +223,45 @@
     ],
     "difficulty": "基础",
     "path": "cards/motor/induction-motor-slip.md"
+  },
+  {
+    "id": "dc-motor-emf-torque",
+    "title": "直流电动机电枢电动势与电磁转矩",
+    "course": "电机及拖动",
+    "chapter": "直流电动机",
+    "tags": [
+      "直流电动机",
+      "电枢电动势",
+      "电磁转矩"
+    ],
+    "difficulty": "基础",
+    "path": "cards/motor/dc-motor-emf-torque.md"
+  },
+  {
+    "id": "inverting-amplifier",
+    "title": "反相比例运算放大器增益计算",
+    "course": "模拟电子技术",
+    "chapter": "集成运算放大器",
+    "tags": [
+      "运放",
+      "反相放大",
+      "虚短虚断"
+    ],
+    "difficulty": "基础",
+    "path": "cards/analog/inverting-amplifier.md"
+  },
+  {
+    "id": "plc-self-locking-interlock",
+    "title": "PLC 起保停自锁与正反转互锁",
+    "course": "PLC",
+    "chapter": "基本指令与梯形图",
+    "tags": [
+      "PLC",
+      "自锁",
+      "互锁",
+      "梯形图"
+    ],
+    "difficulty": "基础",
+    "path": "cards/plc/plc-self-locking-interlock.md"
   }
 ]

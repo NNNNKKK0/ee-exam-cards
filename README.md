@@ -22,15 +22,30 @@
 
 ## 卡片索引
 
-完整索引见 [cards/INDEX.md](cards/INDEX.md)（由脚本自动生成）。当前示例卡：
+完整索引见 [cards/INDEX.md](cards/INDEX.md)（由脚本自动生成）。当前共 **20 张卡**：
 
 | 课程 | 题型卡 | 难度 |
 | --- | --- | --- |
-| 数字电子技术 | [卡诺图化简逻辑函数](cards/digital/karnaugh-simplification.md) | 基础 |
-| 数字电子技术 | [74LS161 反馈清零法构成九进制计数器](cards/digital/74ls161-mod9-counter.md) | 进阶 |
 | 数字电子技术 | [555 定时器构成多谐振荡器](cards/digital/555-astable.md) | 基础 |
+| 数字电子技术 | [555 定时器构成施密特触发器](cards/digital/555-schmitt-trigger.md) | 基础 |
+| 数字电子技术 | [74LS138 译码器实现组合逻辑函数](cards/digital/74ls138-decoder.md) | 进阶 |
+| 数字电子技术 | [74LS151 数据选择器选通与实现函数](cards/digital/74ls151-data-selector.md) | 基础 |
+| 数字电子技术 | [74LS161 反馈清零法构成九进制计数器](cards/digital/74ls161-mod9-counter.md) | 进阶 |
+| 数字电子技术 | [JK 触发器特性方程与翻转计数](cards/digital/jk-flip-flop-toggle.md) | 基础 |
+| 数字电子技术 | [卡诺图化简逻辑函数](cards/digital/karnaugh-simplification.md) | 基础 |
+| 数字电子技术 | [同步六进制计数器状态转换与自启动](cards/digital/synchronous-counter-mod6.md) | 进阶 |
+| 数字电子技术 | [原码反码补码转换与表示范围](cards/digital/twos-complement.md) | 基础 |
+| 自动控制原理 | [反馈系统闭环传递函数与直流增益](cards/control/feedback-transfer-function.md) | 基础 |
+| 自动控制原理 | [截止频率与相位裕度计算](cards/control/phase-margin.md) | 进阶 |
+| 自动控制原理 | [根轨迹渐近线重心与倾角](cards/control/root-locus-asymptotes.md) | 基础 |
 | 自动控制原理 | [劳斯判据判断稳定性与参数范围](cards/control/routh-stability.md) | 基础 |
+| 自动控制原理 | [二阶系统阶跃响应超调量与峰值时间](cards/control/second-order-step-response.md) | 基础 |
+| 自动控制原理 | [系统型别与稳态误差系数](cards/control/steady-state-error.md) | 基础 |
+| 电机及拖动 | [直流电动机电枢电动势与电磁转矩](cards/motor/dc-motor-emf-torque.md) | 基础 |
 | 电机及拖动 | [异步电动机同步转速与转差率](cards/motor/induction-motor-slip.md) | 基础 |
+| 电机及拖动 | [变压器阻抗折算与变比](cards/motor/transformer-impedance-referral.md) | 基础 |
+| 模拟电子技术 | [反相比例运算放大器增益计算](cards/analog/inverting-amplifier.md) | 基础 |
+| PLC | [PLC 起保停自锁与正反转互锁](cards/plc/plc-self-locking-interlock.md) | 基础 |
 
 ## 本地运行
 
@@ -67,7 +82,7 @@ python3 -m http.server 8000
 ## 路线图
 
 - [x] 仓库骨架：卡片模板、校验脚本、索引生成、Anki 导出、静态网站
-- [ ] **20 张卡**：五门课程各补齐高频题型（数电时序电路、模电运放、自控根轨迹/频域、电机启动调速、PLC 基本指令）
+- [x] **20 张卡**：五门课程各补齐高频题型（数电时序电路、模电运放、自控根轨迹/频域、电机启动调速、PLC 基本指令）
 - [ ] **网站**：卡片正文在线阅读、按课程/难度/标签筛选、全文搜索
 - [ ] **Anki**：按课程拆分牌组、公式渲染优化、牌组一键下载
 - [ ] **图片卡渲染**：把卡片渲染成适合手机保存和转发的图片（期末季传播）
